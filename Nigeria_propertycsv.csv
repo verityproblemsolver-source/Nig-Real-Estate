@@ -1,0 +1,8 @@
+property_id,location,property_type,price_naira,size_sqft,status
+1,Ogbomoso,Plot of Land,4500000,5400,Available
+2,Ibadan (Bodija),3 Bedroom Flat,28000000,2200,Sold
+3,Lekki Phase 1,4 Bedroom Duplex,150000000,4500,Available
+4,Ikeja,Commercial Shop,45000000,1200,Available
+5,Ogbomoso,2 Bedroom Flat,12000000,1800,Sold
+6,Ibadan (Ring Road),Plot of Land,8500000,5400,Available
+7,Abuja (Gwarinpa),3 Bedroom Flat,45000000,2400,Available
